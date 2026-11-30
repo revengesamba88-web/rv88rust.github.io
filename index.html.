@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rv88 Rust Clan | Official</title>
+<meta name="description" content="Rv88 Rust Clan — PvP, Raids, Teamplay. Официальное сообщество Rust.">
+<meta name="keywords" content="Rv88, Rv88 Rust, Revenge88, Rust Clan">
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#090909;color:white;
+font-family:Arial,sans-serif;text-align:center;
+}
+header{padding:25px;border-bottom:1px solid #292929}
+.logo{color:#e32636;font-size:38px;font-weight:900}
+nav{padding:15px;color:#aaa}
+.hero{padding:100px 20px 80px;
+background:radial-gradient(ellipse at center,#401015 0%,#090909 70%)}
+h1{font-size:48px;margin:10px}
+h1 span{color:#e32636}
+p{color:#bbb;line-height:1.7}
+.button{
+display:inline-block;margin:20px 8px;padding:16px 28px;
+background:#d51e30;color:white;text-decoration:none;
+font-weight:bold;border-radius:5px;
+}
+.button.secondary{background:#242424}
+section{padding:45px 20px;max-width:850px;margin:auto}
+h2{color:#e32636}
+.cards{display:flex;gap:15px;justify-content:center;flex-wrap:wrap}
+.card{background:#171717;border:1px solid #333;
+padding:25px;border-radius:8px;flex:1;min-width:190px}
+footer{padding:25px;color:#777;border-top:1px solid #292929}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">RV88</div>
+<nav>OFFICIAL RUST CLAN</nav>
+</header>
+<div class="hero">
+<p>WELCOME TO THE OFFICIAL WEBSITE</p>
+<h1>Rv88 <span>RUST CLAN</span></h1>
+<p>Revenge88 — PvP • Raids • Teamplay</p>
+<a class="button" href="https://discord.gg/qJhNqhxwx">JOIN OUR DISCORD</a>
+</div>
+<section>
+<h2>ABOUT US</h2>
+<p>Rv88 — Rust gaming clan, объединяющий игроков, которые ценят командную работу, активность и развитие. Наша цель — создавать сильную и организованную команду.</p>
+</section>
+<section>
+<h2>OUR ACTIVITIES</h2>
+<div class="cards">
+<div class="card"><h3>PvP</h3><p>Командные сражения</p></div>
+<div class="card"><h3>RAIDS</h3><p>Рейды и защита баз</p></div>
+<div class="card"><h3>TEAMPLAY</h3><p>Координация и работа в команде</p></div>
+</div>
+</section>
+<section>
+<h2>JOIN Rv88</h2>
+<p>Хочешь стать частью нашей команды? Переходи в Discord и знакомься с сообществом.</p>
+<a class="button" href="https://discord.gg/qJhNqhxwx">JOIN Rv88</a>
+</section>
+<footer>© 2026 Rv88 Rust Clan | Revenge88</footer>
+</body>
+</html>
